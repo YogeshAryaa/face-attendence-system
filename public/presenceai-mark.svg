@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="112" x2="118" y2="8" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4B0EBC"/>
+      <stop offset=".52" stop-color="#353BCB"/>
+      <stop offset="1" stop-color="#168FDB"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="28" y1="30" x2="100" y2="103" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#66F5FF"/>
+      <stop offset=".62" stop-color="#72D8FF"/>
+      <stop offset="1" stop-color="#E88DFF"/>
+    </linearGradient>
+    <filter id="softGlow" x="12" y="12" width="104" height="104" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <g stroke="url(#glow)" stroke-linecap="round" stroke-linejoin="round" opacity=".95">
+    <path d="m31 42 18-17 19-5 19 9 12 17-16 13-3 17 10 10-13 10-19-3-13 12-16-9 9-17-12-17 5-20Z" stroke-width="2.2"/>
+    <path d="m31 42 20 13 17-35m-17 35 17 6 18-13m-18 13-13 22m13-22 11 28m7-41 5-21m-23 62 20-1m-35-6-17-9m17 9 6 19m-6-19 24-13m-24 13-13 21m34-45 26 4m-26-4 18-22" stroke-width="1.45" opacity=".82"/>
+    <path d="M44 61 56 73 91 37" stroke="#75F8FF" stroke-width="5.5"/>
+    <path d="M44 61 56 73 91 37" stroke="#D7FFFF" stroke-width="1.5"/>
+  </g>
+  <g fill="url(#glow)" filter="url(#softGlow)">
+    <circle cx="31" cy="42" r="3.1"/><circle cx="49" cy="25" r="3.1"/>
+    <circle cx="68" cy="20" r="3.1"/><circle cx="87" cy="29" r="3.1"/>
+    <circle cx="99" cy="46" r="3.1"/><circle cx="83" cy="59" r="3.1"/>
+    <circle cx="70" cy="60" r="3.1"/><circle cx="57" cy="82" r="3.1"/>
+    <circle cx="44" cy="73" r="3.1"/><circle cx="31" cy="64" r="3.1"/>
+    <circle cx="63" cy="104" r="3.1"/><circle cx="89" cy="103" r="3.1"/>
+  </g>
+</svg>
